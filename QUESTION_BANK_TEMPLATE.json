@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "id": "replace-with-unique-id",
+      "year": "2026-2027",
+      "grade": "الصف الثاني الثانوي",
+      "system": "الثانوية العامة",
+      "track": "علمي",
+      "term": 1,
+      "subject": "اسم المادة",
+      "unit": "اسم الوحدة",
+      "lesson": "اسم الدرس",
+      "difficulty": "easy",
+      "type": "choice",
+      "question": "",
+      "choices": [],
+      "answer": 0,
+      "explanation": "",
+      "sourceTitle": "",
+      "sourceURL": "",
+      "sourcePage": 1
+    }
+  ]
+}
